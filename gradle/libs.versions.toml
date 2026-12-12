@@ -1,13 +1,13 @@
 [versions]
 # Spring Boot 4 line, Java 25, Gradle 9.x.
-springBoot = "4.1.1"
+springBoot = "4.2.0"
 springDependencyMgmt = "1.1.7"
 # Publishes the libraries to Maven Central through the Central Portal, signed.
 vanniktechPublish = "0.37.0"
 # Builds the authorization server's container image without a Docker daemon.
-jib = "3.5.4"
+jib = "3.5.6"
 # Not managed by the Boot 4.1 BOM (comes transitively via Spring Security); pinned explicitly.
-nimbus = "10.10"
+nimbus = "10.11.1"
 
 [libraries]
 # Gradle plugin artifacts consumed by buildSrc convention plugins.
